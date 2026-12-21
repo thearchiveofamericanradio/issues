@@ -9,7 +9,6 @@ Please open a new issue in the [Issues](https://github.com/thearchiveofamericanr
 ## Resources
 
 - Website: https://www.radioindex.org
-- Data & Catalog: https://www.radioindex.org/data
 
 ## Security
 
